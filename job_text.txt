@@ -1,0 +1,20 @@
+
+
+We are looking for a Guardian of the Digital Realm (Cybersecurity Engineer).
+
+Mission Briefing:
+Your core objective is to stand as the ultimate shield for our cloud infrastructure 
+and applications. You will architect robust defense mechanisms, hunt for sophisticated 
+threats before they strike, and lead incident response operations. You'll ensure our 
+global users' data remains an impenetrable fortress, owning security from code review to production.
+
+Requirements & Arsenal:
+- Bachelor's degree in Cybersecurity, Information Technology, or equivalent practical experience.
+- Deep expertise in cloud security architecture (AWS, Azure, or GCP).
+- Strong proficiency in scripting and automation (Python, Bash, or Go).
+- Hands-on experience with SIEM tools, IDS/IPS, and Vulnerability Assessment scanners.
+- Practical mastery of Zero Trust architecture, IAM, and secure API design.
+- Frameworks & Standards: Familiarity with NIST, ISO 27001, and OWASP Top 10.
+- Proven track record in threat hunting, penetration testing, and incident response.
+- Exceptional analytical mindset and tactical problem-solving under pressure.
+- Certified Information Systems Security Professional (CISSP) or CEH is a strong plus.س
